@@ -77,7 +77,7 @@ Built a fully custom micro-drone from the ground up — no off-the-shelf flight 
 ---
 
 ### 🤖 ROS2 AMR Autonomous Navigation (In Progress)
-> ROS2 Jazzy · Gazebo · slam_toolbox · Nav2 · TurtleBot3
+> ROS2 Jazzy & Lyrical Luth · Gazebo · slam_toolbox · Nav2 · TurtleBot3
 
 Differential-drive robot simulation with real-time SLAM map building and autonomous waypoint navigation using Nav2 — directly mirrors AMR/AGV software stacks used in warehouse and industrial robotics.
 
@@ -100,7 +100,7 @@ Differential-drive robot simulation with real-time SLAM map building and autonom
 |---|---|
 | **Hardware + Software** | Full-stack robotics — I understand what runs under the code |
 | **ROS2 & Navigation** | SLAM, Nav2, sensor fusion, autonomous waypoint navigation |
-| **Embedded Firmware** | ESP32, RPi5, RTOS, PID, motor control, custom ESC design |
+| **Embedded Firmware** | ESP32, RPi5, RTOS, PID, motor control, custom ESC design & Flight Controller |
 | **Sensor Integration** | LiDAR, IMU, Barometer — real hardware experience |
 | **Robot Kinematics** | Differential drive, weight management, motion planning theory |
 | **AI-Augmented Dev** | Faster delivery, smarter debugging — less back-and-forth |
