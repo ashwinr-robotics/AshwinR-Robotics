@@ -1,10 +1,20 @@
 <div align="center">
 
-<!-- Dynamic header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Ashwin%20Ramesh&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Robotics%20%26%20Automation%20Engineer&descAlignY=58&descColor=a78bfa" width="100%"/>
+<h1>
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+  Hi, I'm Ashwin Ramesh
+</h1>
+
+<h3>Robotics & Automation Engineer · Embedded Systems · ROS2 · Custom Hardware</h3>
 
 <!-- Typing animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+robots+that+think+and+move.;ROS2+%7C+Embedded+Systems+%7C+Custom+Hardware.;From+firmware+to+full+autonomy.;Open+for+freelance+%26+collaboration." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+robots+that+think+and+move.;ROS2+%7C+Embedded+Systems+%7C+Custom+Hardware.;From+firmware+to+full+autonomy.;Open+for+freelance+%26+collaboration." alt="Typing SVG" />
+
+<br/>
+
+[![Email](https://img.shields.io/badge/Email-ashwinr.offhandles%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashwinr.offhandles@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ashwin%20Ramesh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashwin-ramesh-b51647271)
+[![GitHub](https://img.shields.io/badge/GitHub-ashwinr--robotics-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashwinr-robotics)
 
 </div>
 
@@ -15,7 +25,7 @@
 I'm a final-year **Robotics & Automation Engineering** student at **United Institute of Technology**, building real-world autonomous systems from the ground up — hardware, firmware, and software.
 
 I don't just simulate robots. I build them:
-- ⚡ Designed and flew a **custom micro-drone** with a flight controller I built from scratch — ESP32-S3, custom ESCs, LiDAR obstacle avoidance
+- ⚡ Designed and flew a **custom micro-drone** with a flight controller built from scratch — ESP32-S3, custom ESCs, LiDAR obstacle avoidance
 - 🤖 Developed **dual-brain embedded architecture** for a Humanoid AGV at **Balvion Technologies** — seamless multi-core workflow for real-time robotic control
 - 🗺️ Building **ROS2-based autonomous navigation** systems with SLAM and Nav2
 
@@ -28,16 +38,17 @@ I use **AI-augmented development** to ship faster and debug smarter — and I'm 
 <div align="center">
 
 ### Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
 ### Robotics & Embedded
 ![ROS2](https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white)
 ![Gazebo](https://img.shields.io/badge/Gazebo-FF6600?style=for-the-badge&logoColor=white)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white)
+![Raspberry Pi 5](https://img.shields.io/badge/Raspberry%20Pi%205-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white)
 
 ### Sensors & Hardware
 ![LiDAR](https://img.shields.io/badge/LiDAR-TF--Luna-6C3483?style=for-the-badge)
@@ -89,7 +100,7 @@ Differential-drive robot simulation with real-time SLAM map building and autonom
 |---|---|
 | **Hardware + Software** | Full-stack robotics — I understand what runs under the code |
 | **ROS2 & Navigation** | SLAM, Nav2, sensor fusion, autonomous waypoint navigation |
-| **Embedded Firmware** | ESP32, RTOS, PID, motor control, custom ESC design |
+| **Embedded Firmware** | ESP32, RPi5, RTOS, PID, motor control, custom ESC design |
 | **Sensor Integration** | LiDAR, IMU, Barometer — real hardware experience |
 | **Robot Kinematics** | Differential drive, weight management, motion planning theory |
 | **AI-Augmented Dev** | Faster delivery, smarter debugging — less back-and-forth |
@@ -116,9 +127,11 @@ I'm actively open to **freelance robotics and embedded systems projects** — fi
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-ashwinr.offhandles%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashwinr.offhandles@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ashwin%20Ramesh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ashwin-ramesh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ashwin%20Ramesh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashwin-ramesh-b51647271)
 [![GitHub](https://img.shields.io/badge/GitHub-ashwinr--robotics-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashwinr-robotics)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" width="100%"/>
+<br/>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer)
