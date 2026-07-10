@@ -22,7 +22,7 @@
 
 ## 👋 About Me
 
-I'm a final-year **Robotics & Automation Engineering** student at **United Institute of Technology**, building real-world autonomous systems from the ground up — hardware, firmware, and software.
+I'm a final-year **Robotics & Automation Engineering** student, building real-world autonomous systems from the ground up — hardware, firmware, and software.
 
 I don't just simulate robots. I build them:
 - ⚡ Designed and flew a **custom micro-drone** with a flight controller built from scratch — ESP32-S3, custom ESCs, LiDAR obstacle avoidance
